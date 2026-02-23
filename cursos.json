@@ -1,0 +1,34 @@
+{
+  "cursos": [
+    {
+      "titulo": "TypeScript Fundamentals",
+      "tag": "Linguagens: Domine a tipagem estática.",
+      "duracao": "4 semanas",
+      "nivel": "Iniciante"
+    },
+    {
+      "titulo": "Arquitetura Clean",
+      "tag": "Arquitetura: Sistemas escaláveis e robustos.",
+      "duracao": "6 semanas",
+      "nivel": "Intermediário"
+    },
+    {
+      "titulo": "CSS Moderno",
+      "tag": "Frontend: Layouts com Grid e Flexbox.",
+      "duracao": "5 semanas",
+      "nivel": "Iniciante"
+    },
+    {
+      "titulo": "Node.js Enterprise",
+      "tag": "Backend: APIs escaláveis com padrões de mercado.",
+      "duracao": "8 semanas",
+      "nivel": "Avançado"
+    },
+    {
+      "titulo": "COBOL para Mainframe",
+      "tag": "Legacy Systems: Domine processamento batch e sistemas corporativos.",
+      "duracao": "10 semanas",
+      "nivel": "Avançado"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "compilerOptions": {
+
+    "target": "ES6",
+    "module": "ESNEXT",
+    "outDir": "./src",
+    "strict": true,
+    "lib": ["DOM", "ESNext"],
+    "esModuleInterop": true
+  }
+}

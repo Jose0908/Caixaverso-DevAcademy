@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DevAcademy</title>
+    <link rel="stylesheet" href="styles.css">
+
+</head>
+
+<body>
+    <header>
+        <h1>DevAcademy</h1>
+
+        <nav>
+            <button class="hamburger" id="hamburger">
+                ☰
+            </button>
+
+            <ul id="nav-links">
+                <li><a href="#">Cursos</a></li>
+                <li><a href="#">Mentoria</a></li>
+                <li><a href="#">Comunidade</a></li>
+                <li><a href="#">Entrar</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="busca-container" aria-label="Busca de cursos por tecnologia">
+            <form role="search" id="busca">
+                <input id="procurar-cursos" type="search" placeholder="Buscar Tecnologia (ex: TypeScript)..."
+                    aria-label="Pesquisar cursos">
+            </form>
+        </section>
+
+        <section id="cursos" aria-label="Lista de cursos disponíveis">
+        </section>
+
+    </main>
+
+    <footer>
+        <section class="sobre" aria-label="Sobre a DevAcademy">
+            <h2><span>Dev</span>Academy</h2>
+            <p>Acelerando carreiras tech com foco no que o mercado realmente pede.</p>
+        </section>
+
+        <section class="explorar" aria-label="Explorar opções de cursos, mentoria e comunidade">
+            <h3>EXPLORAR</h3>
+            <ul>
+                <li><a href="#">Cursos</a></li>
+                <li><a href="#">Mentoria</a></li>
+                <li><a href="#">Comunidade</a></li>
+        </section>
+
+        <section class="newsletter " aria-label="Inscrição para receber novidades por email">
+            <h3>NEWSLETTER</h3>
+            <form role="newsletter">
+                <input type="email" placeholder="E-mail" aria-label="Insira seu email para receber novidades">
+                <button type="submit">OK</button>
+            </form>
+        </section>
+
+    </footer>
+
+    <script type="module" src="./src/script.js"></script>
+</body>
+
+</html>
