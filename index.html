@@ -11,10 +11,12 @@
 
 <body>
     <header>
-        <h1>DevAcademy</h1>
-
+        <h1 aria-label="Logo da DevAcademy">
+            <a href="/">DevAcademy</a>
+        </h1>
         <nav>
-            <button class="hamburger" id="hamburger">
+            <button class="hamburger" id="hamburger" aria-label="Abrir menu" aria-expanded="false"
+                aria-controls="nav-links">
                 ☰
             </button>
 
@@ -52,16 +54,16 @@
                 <li><a href="#">Cursos</a></li>
                 <li><a href="#">Mentoria</a></li>
                 <li><a href="#">Comunidade</a></li>
+            </ul>
         </section>
 
         <section class="newsletter " aria-label="Inscrição para receber novidades por email">
             <h3>NEWSLETTER</h3>
-            <form role="newsletter">
+            <form aria-label="Formulário de inscrição na newsletter">
                 <input type="email" placeholder="E-mail" aria-label="Insira seu email para receber novidades">
                 <button type="submit">OK</button>
             </form>
         </section>
-
     </footer>
 
     <script type="module" src="./src/script.js"></script>

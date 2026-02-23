@@ -29,6 +29,12 @@
       "tag": "Legacy Systems: Domine processamento batch e sistemas corporativos.",
       "duracao": "10 semanas",
       "nivel": "Avançado"
+    },
+    {
+      "titulo": "Python para Data Science",
+      "tag": "Data Science: Análise de dados e machine learning com Python.",
+      "duracao": "6 semanas",
+      "nivel": "Intermediário"
     }
   ]
 }
